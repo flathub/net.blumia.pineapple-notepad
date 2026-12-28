@@ -24,8 +24,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/BLumia/pineapple-notepad.git
-        tag: '2.1.1'
-        commit: f23eae1ffaa55f971ff9e8c96a407b3568721d11
+        tag: '2.1.2'
+        commit: 14029628eb98d2c9105bf777ebe0cfc418c7a488
         x-checker-data:
           type: git
           tag-pattern: ^([\d.]+)$
